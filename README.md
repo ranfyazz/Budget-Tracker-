@@ -1,6 +1,3 @@
-Our Project is created a group of 2nd year college students
-
-
 It helps you keep track of your income and expenses by allowing you to record your daily financial transactions in one place. Instead of relying on memory or writing everything on paper, you can easily organize your finances and have a complete record of where your money comes from and where it goes.
 
 It helps you remember your past transactions by storing your financial records, making it easier to review your spending history whenever you need it. Whether you want to check how much you spent on food, transportation, bills, or other expenses, you can quickly access the information without searching through receipts or notes.
